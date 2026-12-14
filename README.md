@@ -6,6 +6,19 @@ MindRhythm combines short mood, energy, and tension check-ins with permission-ba
 
 The product is designed for general wellbeing and self-reflection. It does not diagnose, treat, or predict mental-health conditions.
 
+## Evaluation summary
+
+| Dimension | MindRhythm's evidence |
+|---|---|
+| **Innovation** | Connects personal-baseline changes to one activity, measures the user's before-and-after response, and improves future activity ranking |
+| **Mobile relevance** | Uses permission-based Android context, immediate check-ins, local storage, and on-device AI; no camera, microphone, or precise location |
+| **Feasibility** | Uses established Android APIs, a narrow end-to-end flow, deterministic analytics, and a template fallback when the local model is unavailable |
+| **Real-world impact** | Helps users notice changes earlier and learn which small actions they personally find useful without uploading intimate data |
+
+The defining feature is the **closed feedback loop**, not the chatbot: observe a change, explain the evidence, try one action, measure the response, and remember what appeared helpful.
+
+See [`docs/EVALUATION_ALIGNMENT.md`](docs/EVALUATION_ALIGNMENT.md) for the complete evaluation case.
+
 ## The problem
 
 Changes in sleep, energy, concentration, and daily routines can be difficult to notice while they are happening. Existing tools often focus on only one part of the problem: manual mood journals, screen-time totals, or generic conversational support.
@@ -54,6 +67,7 @@ Learn what appears helpful for this user
 
 ## Repository contents
 
+- [`docs/EVALUATION_ALIGNMENT.md`](docs/EVALUATION_ALIGNMENT.md) — evidence for innovation, mobile relevance, feasibility, and real-world impact
 - [`docs/PRODUCT_BRIEF.md`](docs/PRODUCT_BRIEF.md) — problem, solution, users, differentiation, and outcomes
 - [`docs/TECHNICAL_DESIGN.md`](docs/TECHNICAL_DESIGN.md) — Android architecture, data flow, analytics, and local AI
 - [`docs/PRIVACY_AND_SAFETY.md`](docs/PRIVACY_AND_SAFETY.md) — data boundaries, consent, safety, and product claims

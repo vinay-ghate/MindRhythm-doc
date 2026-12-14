@@ -87,6 +87,32 @@ The primary differentiators are:
 - useful operation without an account or network connection; and
 - collection boundaries that exclude message content and invasive sensors.
 
+### Competitive position
+
+MindRhythm connects capabilities that are usually separated:
+
+| Product category | Common strength | Gap addressed by MindRhythm |
+|---|---|---|
+| Mood journals | Direct emotional check-ins | Add permission-based behavioural context |
+| Digital-wellbeing tools | Screen-time and focus controls | Add the user's reported mood, energy, and tension |
+| Symptom trackers | Long-term factors and correlations | Add immediate interruption context and activity feedback |
+| AI companions | Accessible conversation and exercises | Ground reflections in transparent, locally calculated facts |
+| Research sensing platforms | Rich passive measurements | Offer a smaller, consumer-controlled, offline experience |
+
+The product does not claim that each individual capability is new. Its innovation is the privacy-preserving loop that observes a personal change, recommends one eligible activity, measures the reported response, and improves the next recommendation.
+
+## Real-world value
+
+MindRhythm is intended to create practical value without making medical claims:
+
+- **Earlier awareness:** show a change while it is still understandable and actionable.
+- **Lower effort:** combine short check-ins with optional context rather than requiring a long daily journal.
+- **Personal usefulness:** remember which activities the user found helpful instead of repeating generic advice.
+- **Privacy and access:** preserve core functionality offline and without an account.
+- **User agency:** explain evidence, confidence, and missing data so the user can accept or reject each observation.
+
+A successful experience is not one that maximizes engagement. It is one that helps the user understand a pattern, take a manageable action, and leave the application.
+
 ## Success measures
 
 Initial product evaluation should measure:

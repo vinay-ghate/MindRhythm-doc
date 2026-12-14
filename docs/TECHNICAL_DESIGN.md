@@ -32,6 +32,21 @@ Compose user interface
 - Optional Health Connect integration
 - A quantized Android-compatible local model runtime
 
+## Feasibility decisions
+
+| Product need | Practical implementation | Failure-safe behaviour |
+|---|---|---|
+| Fast check-ins | Native Compose controls and Room writes | No model dependency |
+| Personal baseline | Median-based Kotlin calculations | Show insufficient data instead of guessing |
+| App-use context | UsageStatsManager after explicit access | Continue in manual-only mode |
+| Interruption context | NotificationListenerService metadata | Omit the metric when access is absent |
+| Sleep and movement | Optional Health Connect records | Use user-entered sleep quality |
+| Supportive reflection | Small local model using structured facts | Render a deterministic template |
+| Timely background work | WorkManager with battery-aware constraints | Aggregate when the app next opens |
+| Sensitive note storage | Android Keystore-protected encryption | Disable notes if secure storage fails |
+
+No backend is required for the core flow. No root access, Accessibility Service, continuous camera or microphone processing, or operating-system modification is required.
+
 ## Data sources
 
 ### Required user input
