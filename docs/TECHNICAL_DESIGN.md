@@ -32,7 +32,7 @@ Compose user interface
 - Optional Health Connect integration
 - A quantized Android-compatible local model runtime
 
-## Feasibility decisions
+## Implementation choices
 
 | Product need | Practical implementation | Failure-safe behaviour |
 |---|---|---|
